@@ -28,5 +28,7 @@ npx expo start
 ```
 
 ### 4. Open the app on your phone
-In samsung install expo go, open it and scan the qr from terminal, allow device location
-In iphone - install expo go - open camera and scan qr and allow device location
+
+**Android (Samsung):** Install [Expo Go](https://expo.dev/go), open it, and scan the QR code displayed in the terminal. Allow location permissions when prompted.
+
+**iPhone:** Install [Expo Go](https://expo.dev/go), open the Camera app, and scan the QR code displayed in the terminal. Allow location permissions when prompted.
